@@ -1,3 +1,3 @@
-chitramitra-build=287b7668ee592613c8b3a9b119230595ec20de6f
+chitramitra-build=ea8407718f245d9b19567cd1f426a922df65a0a4
 base=https://chitramitra.pages.dev
 status=ok
